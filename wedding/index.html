@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Invitation – Ayishath Zabeena & Rizwan Aashir | 12 July 2026</title>
+  <meta name="description" content="With the blessings of Allah (SWT), you are cordially invited to the Nikah of Ayishath Zabeena & Rizwan Aashir on 12 July 2026.">
+  <meta property="og:title" content="Zabeena & Rizwan – Wedding Invitation">
+  <meta property="og:description" content="Join us to celebrate our blessed Nikah on 12 July 2026.">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Cinzel+Decorative:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══ LOADING SCREEN ══ -->
+  <div id="loader">
+    <div class="loader-bismillah">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- ══ MUTE BUTTON ══ -->
+  <button id="muteBtn" title="Toggle Music" aria-label="Toggle background music">🔇</button>
+
+  <!-- ══ BACKGROUND AUDIO ══ -->
+  <!-- To enable music: add src="your-nasheed.mp3" to the audio tag below -->
+  <audio id="bgAudio" loop preload="none" src="nasheed.mp3.mp3"></audio>
+
+
+  <!-- ════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════ -->
+  <section id="hero" class="section">
+    <div class="geo-bg"></div>
+
+    <!-- Gold sparkle dots -->
+    <div class="sparkle" style="top:15%;left:8%;animation-delay:0s"></div>
+    <div class="sparkle" style="top:25%;left:92%;animation-delay:0.8s"></div>
+    <div class="sparkle" style="top:70%;left:5%;animation-delay:1.4s"></div>
+    <div class="sparkle" style="top:80%;left:90%;animation-delay:0.4s"></div>
+    <div class="sparkle" style="top:50%;left:50%;animation-delay:2s"></div>
+
+    <!-- Crescent moons -->
+    <div class="crescent" style="top:6%;right:6%;animation-delay:0s">
+      <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+        <path d="M28 8C18 8 10 16 10 26s8 18 18 18c4 0 7.7-1.3 10.6-3.5C32.8 43 24.4 46 16 44 6 40.5 0 30.5 2 20 4 9.5 14.5 3.5 25 5c1 .17 2 .4 3 .7z" fill="#C9A84C" opacity=".6"/>
+      </svg>
+    </div>
+    <div class="crescent" style="bottom:12%;left:4%;animation-delay:1.2s">
+      <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+        <path d="M28 8C18 8 10 16 10 26s8 18 18 18c4 0 7.7-1.3 10.6-3.5C32.8 43 24.4 46 16 44 6 40.5 0 30.5 2 20 4 9.5 14.5 3.5 25 5c1 .17 2 .4 3 .7z" fill="#C9A84C" opacity=".5"/>
+      </svg>
+    </div>
+
+    <!-- Bismillah -->
+    <div class="hero-bismillah">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+
+    <!-- Gold ornament -->
+    <div class="hero-ornament" aria-hidden="true">
+      <svg viewBox="0 0 260 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="30" x2="90" y2="30" stroke="#C9A84C" stroke-width="1" opacity=".5"/>
+        <path d="M100 30 L115 15 L130 30 L115 45 Z" fill="#C9A84C" opacity=".7"/>
+        <circle cx="130" cy="30" r="5" fill="#C9A84C"/>
+        <path d="M130 30 L145 15 L160 30 L145 45 Z" fill="#C9A84C" opacity=".7"/>
+        <line x1="170" y1="30" x2="260" y2="30" stroke="#C9A84C" stroke-width="1" opacity=".5"/>
+        <circle cx="50" cy="30" r="2" fill="#C9A84C" opacity=".6"/>
+        <circle cx="70" cy="30" r="2" fill="#C9A84C" opacity=".6"/>
+        <circle cx="190" cy="30" r="2" fill="#C9A84C" opacity=".6"/>
+        <circle cx="210" cy="30" r="2" fill="#C9A84C" opacity=".6"/>
+      </svg>
+    </div>
+
+    <!-- Couple names -->
+    <h1 class="hero-names">
+      <span class="name-bride">Ayishath Zabeena</span>
+      <span class="hero-amp">&amp;</span>
+      <span class="name-groom">Rizwan Aashir</span>
+    </h1>
+
+    <p class="hero-date">✦ 12 July 2026 ✦</p>
+
+    <p class="hero-welcome">
+      "With the blessings of Allah (SWT), we joyfully invite you to celebrate our wedding and share in the happiness of this blessed occasion. Your presence and prayers will make our day truly special."
+    </p>
+
+    <!-- Live Countdown Timer -->
+    <div class="countdown" id="countdown" role="timer" aria-label="Countdown to Nikah">
+      <div class="countdown-unit">
+        <span class="countdown-number" id="cd-days">00</span>
+        <span class="countdown-label">Days</span>
+      </div>
+      <div class="countdown-unit">
+        <span class="countdown-number" id="cd-hours">00</span>
+        <span class="countdown-label">Hours</span>
+      </div>
+      <div class="countdown-unit">
+        <span class="countdown-number" id="cd-mins">00</span>
+        <span class="countdown-label">Minutes</span>
+      </div>
+      <div class="countdown-unit">
+        <span class="countdown-number" id="cd-secs">00</span>
+        <span class="countdown-label">Seconds</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">↓</div>
+  </section>
+
+
+  <!-- ════════════════════════════════
+       COUPLE SECTION
+  ════════════════════════════════ -->
+  <section id="couple" class="section">
+    <span class="section-eyebrow">The Blessed Union</span>
+    <h2 class="section-title">The Couple</h2>
+    <div class="divider">
+      <div class="divider-line"></div>
+      <div class="divider-icon">✦</div>
+      <div class="divider-line"></div>
+    </div>
+
+    <div class="couple-grid reveal" style="margin-top:48px">
+      <div class="couple-card">
+        <div class="couple-avatar">🌸</div>
+        <div class="couple-role">The Bride</div>
+        <div class="couple-name">Ayishath<br>Zabeena</div>
+      </div>
+      <div class="couple-center">
+        <svg viewBox="0 0 60 80" width="60" height="80" fill="none">
+          <path d="M30 5 C30 5 42 18 42 35 C42 52 30 65 30 65 C30 65 18 52 18 35 C18 18 30 5 30 5Z" fill="#C9A84C" opacity=".18"/>
+          <text x="30" y="48" text-anchor="middle" font-size="36" font-family="serif" fill="#C9A84C" opacity=".9">♡</text>
+        </svg>
+      </div>
+      <div class="couple-card">
+        <div class="couple-avatar">🌿</div>
+        <div class="couple-role">The Groom</div>
+        <div class="couple-name">Rizwan<br>Aashir</div>
+      </div>
+    </div>
+
+    <p class="couple-message reveal">
+      "Two hearts united in faith, love, and the blessings of Allah. We invite you to join us as we begin this beautiful journey together."
+    </p>
+  </section>
+
+
+  <!-- ════════════════════════════════
+       EVENTS SECTION
+  ════════════════════════════════ -->
+  <section id="events" class="section">
+    <div class="geo-bg"></div>
+    <span class="section-eyebrow">Save the Dates</span>
+    <h2 class="section-title">Celebrations</h2>
+    <p class="section-subtitle">Two joyful occasions, one eternal bond — join us for every moment.</p>
+
+    <div class="events-grid">
+
+      <!-- Mehendi -->
+      <div class="event-card reveal">
+        <div class="event-icon">🌿</div>
+        <div class="event-type">Ceremony One</div>
+        <h3 class="event-title">Mehendi Ceremony</h3>
+        <div class="event-detail">
+          <span class="event-detail-icon">📅</span>
+          <span>Saturday, 11 July 2026</span>
+        </div>
+        <div class="event-detail">
+          <span class="event-detail-icon">🕛</span>
+          <span>12:00 PM onwards</span>
+        </div>
+        <div class="event-detail">
+          <span class="event-detail-icon">📍</span>
+          <span>KMJM Hall, Kuloor</span>
+        </div>
+        <p class="event-desc">"Join us for a joyful Mehendi celebration filled with colors, laughter, traditions, and unforgettable memories."</p>
+      </div>
+
+      <!-- Nikah -->
+      <div class="event-card reveal">
+        <div class="event-icon">🤍</div>
+        <div class="event-type">Ceremony Two</div>
+        <h3 class="event-title">Nikah Ceremony</h3>
+        <div class="event-detail">
+          <span class="event-detail-icon">📅</span>
+          <span>Sunday, 12 July 2026</span>
+        </div>
+        <div class="event-detail">
+          <span class="event-detail-icon">🕦</span>
+          <span>11:30 AM onwards</span>
+        </div>
+        <div class="event-detail">
+          <span class="event-detail-icon">📍</span>
+          <span>Adka Community Hall, Baikampady</span>
+        </div>
+        <p class="event-desc">"We warmly invite you to witness and celebrate the sacred Nikah as they embark on a beautiful new chapter of life together."</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════
+       VENUE SECTION
+  ════════════════════════════════ -->
+  <section id="venue" class="section">
+    <span class="section-eyebrow">Getting There</span>
+    <h2 class="section-title">Venue Details</h2>
+    <p class="section-subtitle">We look forward to welcoming you at these beautiful venues.</p>
+
+    <div class="venue-grid">
+
+      <!-- Mehendi Venue -->
+      <div class="venue-card reveal">
+        <iframe
+          class="venue-map"
+          src="https://maps.google.com/maps?q=Kuloor+Mangalore+Karnataka&output=embed"
+          loading="lazy"
+          allowfullscreen
+          title="KMJM Hall Kuloor map">
+        </iframe>
+        <div class="venue-info">
+          <span class="venue-badge">Mehendi — 11 July</span>
+          <div class="venue-name">KMJM Hall</div>
+          <div class="venue-address">Kuloor, Mangalore, Karnataka</div>
+          <a class="btn-directions"
+            href="https://www.google.com/maps/search/KMJM+Hall+Kuloor+Mangalore"
+            target="_blank" rel="noopener">
+            🗺️ Get Directions
+          </a>
+        </div>
+      </div>
+
+      <!-- Nikah Venue -->
+      <div class="venue-card reveal">
+        <iframe
+          class="venue-map"
+          src="https://maps.google.com/maps?q=Baikampady+Mangalore+Karnataka&output=embed"
+          loading="lazy"
+          allowfullscreen
+          title="Adka Community Hall Baikampady map">
+        </iframe>
+        <div class="venue-info">
+          <span class="venue-badge">Nikah — 12 July</span>
+          <div class="venue-name">Adka Community Hall</div>
+          <div class="venue-address">Baikampady, Mangalore, Karnataka</div>
+          <a class="btn-directions"
+            href="https://www.google.com/maps/search/Adka+Community+Hall+Baikampady+Mangalore"
+            target="_blank" rel="noopener">
+            🗺️ Get Directions
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════
+       BLESSING / QURAN VERSE SECTION
+  ════════════════════════════════ -->
+  <section id="blessing" class="section">
+    <span class="section-eyebrow">Words of Allah</span>
+    <h2 class="section-title">A Sacred Verse</h2>
+    <div class="divider">
+      <div class="divider-line"></div>
+      <div class="divider-icon">☽</div>
+      <div class="divider-line"></div>
+    </div>
+
+    <div class="verse-box reveal" style="margin-top:40px">
+      <div class="geo-bg"></div>
+      <p class="verse-text">
+        "And among His signs is that He created for you spouses from among yourselves that you may find tranquility in them; and He placed between you affection and mercy."
+      </p>
+      <p class="verse-ref">— Quran 30:21</p>
+    </div>
+
+    <div class="dua-box reveal">
+      <div class="dua-title">دعاء</div>
+      <p class="dua-text">
+        "May Allah (SWT) bless Ayishath Zabeena and Rizwan Aashir with endless love, mercy, happiness, good health, prosperity, and barakah. May their marriage be filled with faith, peace, and togetherness."
+      </p>
+      <span class="ameen">آمين</span>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════
+       ACTIONS SECTION
+  ════════════════════════════════ -->
+  <section id="actions" class="section">
+    <span class="section-eyebrow">Share the Joy</span>
+    <h2 class="section-title">Spread the Blessings</h2>
+
+    <div class="action-buttons">
+      <a class="btn btn-whatsapp" id="whatsappBtn" href="#" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+          <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.123 1.536 5.848L0 24l6.335-1.511A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.896 0-3.67-.509-5.194-1.396l-.371-.217-3.762.897.937-3.669-.239-.387A9.962 9.962 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+        </svg>
+        Share on WhatsApp
+      </a>
+      <button class="btn btn-pdf" id="pdfBtn">
+        📄 Download Invitation
+      </button>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════
+       FOOTER
+  ════════════════════════════════ -->
+  <footer>
+    <div class="footer-geo geo-bg"></div>
+    <div class="footer-names">Ayishath Zabeena &amp; Rizwan Aashir</div>
+    <div class="footer-date">✦ 12 · 07 · 2026 ✦</div>
+    <p class="footer-message">
+      "Your presence and prayers are the greatest gift to us. We look forward to celebrating this blessed occasion with you and your family."
+    </p>
+    <div class="divider" style="margin-bottom:24px">
+      <div class="divider-line" style="background:rgba(255,255,255,0.15)"></div>
+      <div class="divider-icon" style="color:var(--gold)">☽</div>
+      <div class="divider-line" style="background:rgba(255,255,255,0.15)"></div>
+    </div>
+    <p class="footer-copy">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ &nbsp;·&nbsp; Made with love &amp; du'a</p>
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
